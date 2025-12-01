@@ -1,0 +1,48 @@
+﻿.stApp {
+    background: linear-gradient(180deg, #f3f8ff 0%, #ffffff 100%);
+    font-family: 'Inter', sans-serif;
+}
+
+.card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(66, 133, 244, 0.10);
+    margin-bottom: 20px;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #2a3f69;
+}
+
+.blue-text {
+    color: #1a73e8;
+    font-weight: 500;
+}
+
+.progress-container {
+    width: 100%;
+    background: #e2edff;
+    border-radius: 10px;
+    height: 10px;
+}
+
+.progress-bar {
+    background: #1a73e8;
+    height: 10px;
+    border-radius: 10px;
+}
+
+.tile {
+    width: 110px;
+    height: 110px;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(66, 133, 244, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
